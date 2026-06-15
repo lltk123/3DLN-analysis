@@ -1,0 +1,87 @@
+# Keep this initial public repository minimal.
+# Only README.md and selected documentation should be committed until release.
+
+# Data directories
+data/
+Adata/
+raw/
+Raw/
+result/
+results/
+codex_result/
+source_data/
+sourece_data/
+figures/
+plots/
+tmp/
+temp/
+
+# Large spatial/imaging data
+*.h5ad
+*.h5
+*.hdf5
+*.qptiff
+*.qptif
+*.tif
+*.tiff
+*.vsi
+*.nd2
+*.czi
+*.lif
+
+# Tables and source data
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.feather
+*.rds
+*.RData
+
+# Manuscript and figure exports
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+*.ai
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+
+# Environments and secrets
+.env
+.venv/
+venv/
+env/
+.conda/
+*.key
+*.pem
+secrets.*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
