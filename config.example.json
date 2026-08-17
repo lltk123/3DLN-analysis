@@ -1,0 +1,6 @@
+{
+  "project_root": ".",
+  "data_dir": "data/deidentified",
+  "results_dir": "results",
+  "_note": "Illustrative paths only. Current scripts use command-line arguments and do not load this file."
+}

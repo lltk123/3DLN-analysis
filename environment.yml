@@ -1,0 +1,19 @@
+name: 3dln-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - anndata
+  - scanpy
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - statsmodels
+  - shapely
+  - alphashape
+  - networkx
+  - xgboost
+  - openpyxl

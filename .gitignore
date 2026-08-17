@@ -1,13 +1,10 @@
-# Keep this initial public repository minimal.
-# Only README.md and selected documentation should be committed until release.
-
-# Data directories
+# Restricted data and generated results
 data/
-Adata/
 raw/
-Raw/
-result/
+processed/
 results/
+result/
+Adata/
 codex_result/
 source_data/
 sourece_data/
@@ -16,7 +13,7 @@ plots/
 tmp/
 temp/
 
-# Large spatial/imaging data
+# Research data and manuscript artifacts
 *.h5ad
 *.h5
 *.hdf5
@@ -28,8 +25,6 @@ temp/
 *.nd2
 *.czi
 *.lif
-
-# Tables and source data
 *.csv
 *.tsv
 *.xlsx
@@ -39,8 +34,6 @@ temp/
 *.feather
 *.rds
 *.RData
-
-# Manuscript and figure exports
 *.doc
 *.docx
 *.ppt
@@ -53,7 +46,20 @@ temp/
 *.eps
 *.ai
 
-# Python
+# Local configuration, credentials, and environments
+config.local.json
+*.local.json
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+.venv/
+venv/
+env/
+.conda/
+
+# Caches and editor files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -61,27 +67,12 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-
-# R
-.Rhistory
-.RData
-.Ruserdata
-renv/library/
-
-# Environments and secrets
-.env
-.venv/
-venv/
-env/
-.conda/
-*.key
-*.pem
-secrets.*
-
-# Operating system and editor files
 .DS_Store
 Thumbs.db
 desktop.ini
 .vscode/
 .idea/
 
+# Explicitly retain public configuration and environment specifications
+!environment.yml
+!config.example.json
